@@ -1,0 +1,43 @@
+上传到 https://github.com/Jufuqin/ciyi-packs （main 分支根目录）
+共 31 个文件：30 个资源包 + manifest.json
+（manifest 已与远端合并，保留原有 29 个包）
+总大小 16.8 MB
+
+步骤：
+1. 打开仓库 → Add file → Upload files
+2. 把本目录里的全部文件拖进去（含 manifest.json，覆盖旧文件）
+3. Commit changes
+4. 回到这里执行：python publish_lessons.py --mark
+
+文件清单：
+  book-es_xd4_01.ciyipack
+  voice-es_xd4_01.ciyipack
+  book-es_xd4_02.ciyipack
+  voice-es_xd4_02.ciyipack
+  book-es_xd4_03.ciyipack
+  voice-es_xd4_03.ciyipack
+  book-es_xd4_04.ciyipack
+  voice-es_xd4_04.ciyipack
+  book-es_xd4_07.ciyipack
+  voice-es_xd4_07.ciyipack
+  book-es_xd4_08.ciyipack
+  voice-es_xd4_08.ciyipack
+  book-es_xd4_09.ciyipack
+  voice-es_xd4_09.ciyipack
+  book-es_xd4_10.ciyipack
+  voice-es_xd4_10.ciyipack
+  book-es_xd4_11.ciyipack
+  voice-es_xd4_11.ciyipack
+  book-es_xd4_12.ciyipack
+  voice-es_xd4_12.ciyipack
+  book-es_xd4_13.ciyipack
+  voice-es_xd4_13.ciyipack
+  book-es_xd4_14.ciyipack
+  voice-es_xd4_14.ciyipack
+  book-es_xd4_15.ciyipack
+  voice-es_xd4_15.ciyipack
+  book-es_xd5_05.ciyipack
+  voice-es_xd5_05.ciyipack
+  book-es_xd6_06.ciyipack
+  voice-es_xd6_06.ciyipack
+  manifest.json
