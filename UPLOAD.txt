@@ -35,6 +35,7 @@
   voice-es-06.ciyipack
   voice-es-all1.ciyipack
   voice-es-all2.ciyipack
+  voice-es-b2.ciyipack
   voice-es-legal.ciyipack
   voice-es-trade.ciyipack
   voice-es-xd2.ciyipack

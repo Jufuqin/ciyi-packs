@@ -515,9 +515,9 @@
       "series": "dele",
       "desc": "2694 段离线音频，Elvira 音色",
       "words": 2694,
-      "version": 1,
-      "size": 8643062,
-      "sha256": "f20e9d2e4ee0946dadd0c836774d4055feb7402c8d05c5748c82bafe8f5f4d91",
+      "version": 2,
+      "size": 8639708,
+      "sha256": "423861b9b1f17f1568db76a463d845f0a7a0eee5aa54dff529c5e4009243c7bf",
       "file": "voice-es-b2.ciyipack"
     },
     {
@@ -557,9 +557,9 @@
       "series": "vocab",
       "desc": "529 段离线音频，Elvira 音色",
       "words": 529,
-      "version": 1,
-      "size": 6655765,
-      "sha256": "00dd842878ebb69e0131b9bc347e35b9747dbb3543fa1637d278157b4f145735",
+      "version": 2,
+      "size": 6594235,
+      "sha256": "18a87c83bb9841473baff435e4415ce513c0c7d46f44898534d85c47b0f659b1",
       "file": "voice-es-legal.ciyipack"
     },
     {
@@ -585,9 +585,9 @@
       "series": "",
       "desc": "71 段离线音频，Elvira 音色",
       "words": 71,
-      "version": 2,
-      "size": 280853,
-      "sha256": "f4269b4bc1a03403111b540f3f5137a8e670431806a375919a29f0ab06282ce3",
+      "version": 3,
+      "size": 262031,
+      "sha256": "1272626001dfa58f2fcc0b190c901f084e9dd629fd44b95430085e2ea483b18c",
       "file": "voice-es-xd2.ciyipack"
     },
     {
@@ -599,9 +599,9 @@
       "series": "",
       "desc": "100 段离线音频，Elvira 音色",
       "words": 100,
-      "version": 2,
-      "size": 372799,
-      "sha256": "4ad725538ce302aee020988485961d2c394b303090c040608bb0157a90757412",
+      "version": 3,
+      "size": 336985,
+      "sha256": "12db621dd75cffac33696330d51de47dc3ba65e09e1f7b2a5c35da5e7f237f71",
       "file": "voice-es-xd4_01.ciyipack"
     },
     {
@@ -613,9 +613,9 @@
       "series": "",
       "desc": "104 段离线音频，Elvira 音色",
       "words": 104,
-      "version": 2,
-      "size": 374993,
-      "sha256": "897a1dc0f30f34f51d8aca13af8334b8c8f0b2752fe28543317a5b42f99acb13",
+      "version": 3,
+      "size": 347629,
+      "sha256": "1a6be22f8bb388d8b8ce67b318e7b2a960e0c817b0f32c7cd3a3b17999f8f150",
       "file": "voice-es-xd4_02.ciyipack"
     },
     {
@@ -627,9 +627,9 @@
       "series": "",
       "desc": "106 段离线音频，Elvira 音色",
       "words": 106,
-      "version": 2,
-      "size": 359095,
-      "sha256": "734c63741d3807351c64fb5343b7d981a720543bb8f6ff01173a99ceea5473a1",
+      "version": 3,
+      "size": 333741,
+      "sha256": "e541aaca4f7252e8925bd3f07808e4d86566ee63b746eaaac38461b741b7c7f7",
       "file": "voice-es-xd4_03.ciyipack"
     },
     {
@@ -641,9 +641,9 @@
       "series": "",
       "desc": "95 段离线音频，Elvira 音色",
       "words": 95,
-      "version": 2,
-      "size": 325725,
-      "sha256": "4cc27752a478d3c683c382ee16035bff613ede07eeea8fd67551cf577084688f",
+      "version": 3,
+      "size": 307481,
+      "sha256": "ce200b840eb13145ee96c4ed06710ac0f7071264cdda5b9f260c6237b7bc7a93",
       "file": "voice-es-xd4_04.ciyipack"
     },
     {
@@ -655,9 +655,9 @@
       "series": "",
       "desc": "74 段离线音频，Elvira 音色",
       "words": 74,
-      "version": 2,
-      "size": 275691,
-      "sha256": "e22b1e7f6fc9b74b9f1920dc0032c9615b3c0fa8219e9c8909eee513ff3f8213",
+      "version": 3,
+      "size": 255335,
+      "sha256": "dbee95226555beed9345d7329352750d2a361b56956686e2774fbb642c319b5d",
       "file": "voice-es-xd4_05.ciyipack"
     },
     {
@@ -669,9 +669,9 @@
       "series": "textbook",
       "desc": "80 段离线音频，Elvira 音色",
       "words": 80,
-      "version": 1,
-      "size": 681307,
-      "sha256": "557d43c9d276a807e7e52a2a38997c439668273db3212183add8b60dca23742c",
+      "version": 2,
+      "size": 507607,
+      "sha256": "d87fa867ba20f2525209607b3f7694124e836486cfeb38533fb272b05b352da2",
       "file": "voice-es-06.ciyipack"
     },
     {
@@ -683,9 +683,9 @@
       "series": "",
       "desc": "104 段离线音频，Elvira 音色",
       "words": 104,
-      "version": 2,
-      "size": 379630,
-      "sha256": "bf7f9428275c7201a475286fd97ae64fc991d2ea451eea69b8e1bb68bcc47ed0",
+      "version": 3,
+      "size": 344484,
+      "sha256": "1b8a0a136a29720b33a385a658394e2dfb77f8a602681effa0b3399fa705a0e8",
       "file": "voice-es-xd4_07.ciyipack"
     },
     {
@@ -697,9 +697,9 @@
       "series": "",
       "desc": "102 段离线音频，Elvira 音色",
       "words": 102,
-      "version": 2,
-      "size": 370975,
-      "sha256": "f5c447735649a735aa03e03f0a6d5aa2e3eaff69baa88d4fecc864b7247e6252",
+      "version": 3,
+      "size": 335351,
+      "sha256": "f7fd0d2c8b91b8d638c300e6d1aa4624c789c2b3f1c48b8b4b5ca678ef2e8c91",
       "file": "voice-es-xd4_08.ciyipack"
     },
     {
@@ -711,9 +711,9 @@
       "series": "",
       "desc": "98 段离线音频，Elvira 音色",
       "words": 98,
-      "version": 2,
-      "size": 360402,
-      "sha256": "478db165ae7b0302fcddfe7f246f95ebaac072fae2bb7ba6d1ab77504c7b176c",
+      "version": 3,
+      "size": 337262,
+      "sha256": "5e2a90f3fa6443ca965e52ff743159513bef9f23e803b3cec6935fa63e8b7f8d",
       "file": "voice-es-xd4_09.ciyipack"
     },
     {
@@ -725,9 +725,9 @@
       "series": "",
       "desc": "105 段离线音频，Elvira 音色",
       "words": 105,
-      "version": 2,
-      "size": 378216,
-      "sha256": "b6a983c9464121e0dd5bbc477a9706774bfdc761c800e59c40aa7d3c9978d900",
+      "version": 3,
+      "size": 353924,
+      "sha256": "ad8ac7c0cdcd014b75ab487565cabab9490e6d1530a33c9963dbdffe119b4158",
       "file": "voice-es-xd4_10.ciyipack"
     },
     {
@@ -739,9 +739,9 @@
       "series": "",
       "desc": "99 段离线音频，Elvira 音色",
       "words": 99,
-      "version": 2,
-      "size": 323136,
-      "sha256": "c41cdaed3c50179a600895d2e97586c8f62bdf9675b85559772b2d5179d912a8",
+      "version": 3,
+      "size": 302396,
+      "sha256": "d2f8882a735556d4b81d08c0787ceb894f94cec2e71b1786914c29ddab19f1eb",
       "file": "voice-es-xd4_11.ciyipack"
     },
     {
@@ -753,9 +753,9 @@
       "series": "",
       "desc": "100 段离线音频，Elvira 音色",
       "words": 100,
-      "version": 2,
-      "size": 369793,
-      "sha256": "fd365d76d0e02102a4fb23f9be34ba679b24a42b3fd5425e9675324cb4dde686",
+      "version": 3,
+      "size": 342717,
+      "sha256": "e319f5e041103b5d35bd28bc803e1b4b8a89ace55f4269c6b8cbd4841a81f702",
       "file": "voice-es-xd4_12.ciyipack"
     },
     {
@@ -767,9 +767,9 @@
       "series": "",
       "desc": "109 段离线音频，Elvira 音色",
       "words": 109,
-      "version": 2,
-      "size": 402138,
-      "sha256": "174f2dbc13078aeeb3b379d2a73bbe0215a33f23612a6126603698ce8bd281d2",
+      "version": 3,
+      "size": 375448,
+      "sha256": "6ba975153a68c3e0bd336067149de0c0049ad92cd8d218ba9d4546ad52945559",
       "file": "voice-es-xd4_13.ciyipack"
     },
     {
@@ -781,9 +781,9 @@
       "series": "",
       "desc": "116 段离线音频，Elvira 音色",
       "words": 116,
-      "version": 2,
-      "size": 433406,
-      "sha256": "6ca03a5e777d2e27f9de292906870aabf0cd18f16669a76686274545240dfa23",
+      "version": 3,
+      "size": 386454,
+      "sha256": "8f8657aaf2478240132ff7a59a1f78533cf1fe8149ee4f781e26ce830485c2b2",
       "file": "voice-es-xd4_14.ciyipack"
     },
     {
@@ -795,9 +795,9 @@
       "series": "",
       "desc": "108 段离线音频，Elvira 音色",
       "words": 108,
-      "version": 2,
-      "size": 396068,
-      "sha256": "f10988ae97642394aa3d851dda7e4cd8982ebe3ef686136918c2cb07b51886e0",
+      "version": 3,
+      "size": 365534,
+      "sha256": "1fe65305d17d4c6c167f1e3900c5829a6251588b3bcfd01cf6f6aba81172fae3",
       "file": "voice-es-xd4_15.ciyipack"
     },
     {
@@ -809,9 +809,9 @@
       "series": "all",
       "desc": "5370 段离线音频，Elvira 音色；装齐全部分卷即覆盖所有西语词书",
       "words": 5370,
-      "version": 2,
-      "size": 17195893,
-      "sha256": "de1b58fc33f6904babe01a4da87970ac06038a11ed55ea138388e49fd34ab178",
+      "version": 3,
+      "size": 17192539,
+      "sha256": "aa3e2bd007177a19e0582da69d2a18751b53d47c9bf99e26aba37aa3f4df3923",
       "file": "voice-es-all1.ciyipack"
     },
     {
@@ -823,9 +823,9 @@
       "series": "all",
       "desc": "4538 段离线音频，Elvira 音色；装齐全部分卷即覆盖所有西语词书",
       "words": 4538,
-      "version": 4,
-      "size": 22137360,
-      "sha256": "3844d72e0a4c1dad6a73dbb621df07b5818b7b12ec4569c0a8377316842dc25b",
+      "version": 5,
+      "size": 21492216,
+      "sha256": "c6ba3eb06aedbbfb63bf5d0b6ed8f238c68eae04e7e81e1d5eb4b0a1c40b154d",
       "file": "voice-es-all2.ciyipack"
     }
   ]
