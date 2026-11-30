@@ -11,6 +11,14 @@
   book-es_legal.ciyipack
   book-es_trade.ciyipack
   book-es_xd2_08.ciyipack
+  book-es_xd2_09.ciyipack
+  book-es_xd2_10.ciyipack
+  book-es_xd2_11.ciyipack
+  book-es_xd2_12.ciyipack
+  book-es_xd2_13.ciyipack
+  book-es_xd2_14.ciyipack
+  book-es_xd2_15.ciyipack
+  book-es_xd2_16.ciyipack
   book-es_xd4_01.ciyipack
   book-es_xd4_02.ciyipack
   book-es_xd4_03.ciyipack
@@ -39,6 +47,14 @@
   voice-es-legal.ciyipack
   voice-es-trade.ciyipack
   voice-es-xd2.ciyipack
+  voice-es-xd2_09.ciyipack
+  voice-es-xd2_10.ciyipack
+  voice-es-xd2_11.ciyipack
+  voice-es-xd2_12.ciyipack
+  voice-es-xd2_13.ciyipack
+  voice-es-xd2_14.ciyipack
+  voice-es-xd2_15.ciyipack
+  voice-es-xd2_16.ciyipack
   voice-es-xd4_01.ciyipack
   voice-es-xd4_02.ciyipack
   voice-es-xd4_03.ciyipack
