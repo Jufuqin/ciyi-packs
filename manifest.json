@@ -429,11 +429,11 @@
       "tag": "XD4 · U9",
       "lang": "es-ES",
       "series": "",
-      "desc": "《现代西班牙语》4 第9课词汇 · 98 词",
-      "words": 98,
-      "version": 1,
-      "size": 4036,
-      "sha256": "9240dc5e0664d12c73de78fb7e560fe6ec1316000244f40a16a4284332935db1",
+      "desc": "《现代西班牙语》4 第9课词汇 · 81 词",
+      "words": 81,
+      "version": 2,
+      "size": 3303,
+      "sha256": "d5a44abbcd8a8989acd1ecce5826f3d012ba88c85fbe208fd01e13dff9bd1ed6",
       "file": "book-es_xd4_09.ciyipack"
     },
     {
@@ -933,11 +933,11 @@
       "tag": "ES",
       "lang": "es-ES",
       "series": "",
-      "desc": "98 段离线音频，Elvira 音色",
-      "words": 98,
-      "version": 3,
-      "size": 337262,
-      "sha256": "5e2a90f3fa6443ca965e52ff743159513bef9f23e803b3cec6935fa63e8b7f8d",
+      "desc": "81 段离线音频，Elvira 音色",
+      "words": 81,
+      "version": 4,
+      "size": 273110,
+      "sha256": "7b2d44ea065c23e6c94d304b4afde8a3336d76417a86ce7f51bc71dfc01dc8e7",
       "file": "voice-es-xd4_09.ciyipack"
     },
     {
@@ -1045,11 +1045,11 @@
       "tag": "ES",
       "lang": "es-ES",
       "series": "all",
-      "desc": "4728 段离线音频，Elvira 音色；装齐全部分卷即覆盖所有西语词书",
-      "words": 4728,
-      "version": 7,
-      "size": 22135531,
-      "sha256": "8a55bb1381c9627a6d33147264b9729a86848c7442a78539067edfe2bca43451",
+      "desc": "4717 段离线音频，Elvira 音色；装齐全部分卷即覆盖所有西语词书",
+      "words": 4717,
+      "version": 8,
+      "size": 22093937,
+      "sha256": "43dbf97747293271c0603fc86b1160346fa095b45a7b37a4bb6b8e28650907dc",
       "file": "voice-es-all2.ciyipack"
     }
   ]
